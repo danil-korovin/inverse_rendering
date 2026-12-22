@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "objects": [
+    1200,
+    48,
+    60
+  ],
+  "observations": [
+    1200,
+    432,
+    1500
+  ],
+  "epochs": 30,
+  "selected_epoch": 23,
+  "recipe": "weighted",
+  "settings": {
+    "delta": 0.15,
+    "strength": 3e-05,
+    "angular": 0.5,
+    "steps": 8
+  },
+  "win_rate": 0.9373333333333334,
+  "torch": "2.12.0+cpu"
+}
